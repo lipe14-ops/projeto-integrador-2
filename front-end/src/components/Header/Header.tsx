@@ -1,6 +1,6 @@
 import { GiEarthAmerica } from "react-icons/gi";
 
-export type Pagina = 'inicio' | 'estatisticas' | 'explorar' | 'analise' | 'sobre'
+export type Pagina = 'inicio' | 'estatisticas' | 'explorar' | 'sobre'
 
 interface HeaderProps {
   pagina: Pagina
@@ -27,8 +27,7 @@ export function Header({ pagina, onNavegar }: HeaderProps) {
               ['sobre', 'Sobre'],
             ] as const
           ).map(([id, label]) => {
-            // "Estatísticas" reúne o panorama climático e o mapa nacional de anomalias (#analise)
-            const ativo = pagina === id || (id === 'estatisticas' && pagina === 'analise')
+            const ativo = pagina === id
             return (
               <button
                 key={id}

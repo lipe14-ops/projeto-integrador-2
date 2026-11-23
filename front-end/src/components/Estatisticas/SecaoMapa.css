@@ -1,0 +1,87 @@
+.mapa-simples__filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--ed-s3) var(--ed-s5);
+  margin-bottom: var(--ed-s4);
+}
+
+.mapa-simples__mapa {
+  position: relative;
+  /* o Leaflet usa z-index 400–1000 nas camadas; isolate prende tudo aqui dentro
+     para o mapa não passar por cima da barra de filtros e do cabeçalho fixos */
+  z-index: 0;
+  isolation: isolate;
+  height: clamp(420px, 66vh, 680px);
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.mapa-simples__mapa .mapa-wrapper {
+  height: 100%;
+}
+
+.mapa-simples__mapa .coropletico__mapa {
+  width: 100%;
+  height: 100%;
+  background: var(--map-water);
+}
+
+.mapa-simples__lateral {
+  display: grid;
+  gap: var(--ed-s5);
+  align-content: start;
+}
+
+.mapa-simples__legenda {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mapa-simples__legenda i {
+  display: inline-block;
+  width: 22px;
+  height: 14px;
+  margin-right: 8px;
+  border: 1px solid rgb(0 0 0 / 8%);
+  border-radius: 2px;
+  vertical-align: -2px;
+}
+
+.mapa-simples__cidade {
+  display: grid;
+  gap: 6px;
+  padding: var(--ed-s4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #f8fbfa;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.mapa-simples__cidade .ed-link {
+  justify-self: start;
+}
+
+@media (max-width: 760px) {
+  .mapa-simples__mapa {
+    height: 440px;
+  }
+}
+
+.mapa-simples__mapa .coropletico__mapa .leaflet-interactive {
+  cursor: pointer;
+}
+
+.mapa-simples .mapa-status {
+  max-width: calc(100% - 24px);
+  white-space: normal;
+  text-align: center;
+}

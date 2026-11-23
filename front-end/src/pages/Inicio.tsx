@@ -272,7 +272,7 @@ export default function Inicio({ onNavegar }: { onNavegar: (p: Pagina) => void }
           <ul className="inicio-destinos">
             <Destino titulo="Estatísticas gerais" texto="Panorama climático nacional (indicadores, séries, estações, regiões e ENSO) e o mapa de anomalias." onClick={() => onNavegar('estatisticas')} />
             <Destino titulo="Explorar município" texto="Gráficos de um município com El Niño e La Niña ao fundo, comparação e eventos com notícias." onClick={() => onNavegar('explorar')} />
-            <Destino titulo="Mapa de anomalias" texto="Em Estatísticas: frequência, intensidade e sazonalidade dos eventos anômalos em cada município." onClick={() => onNavegar('analise')} />
+            <Destino titulo="Mapa do Brasil" texto="Em Estatísticas: o clima de cada cidade e onde ele mais fugiu do normal." onClick={() => onNavegar('estatisticas')} />
             <Destino titulo="Sobre" texto="Equipe, fontes de dados e detalhes do projeto." onClick={() => onNavegar('sobre')} />
           </ul>
         </Bloco>

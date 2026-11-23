@@ -103,8 +103,8 @@ export function MapaCoropletico({ geometrias, dados, nomes, selecionado, onSelec
       {!aviso && !erro && (
         <div className="mapa-status mapa-status--dica" role="status">
           {uf
-            ? `${nomesUf.get(uf) ?? 'Estado'}: clique em um município`
-            : 'Clique em um estado para ver os municípios'}
+            ? `${nomesUf.get(uf) ?? 'Estado'}: clique em uma cidade`
+            : 'Clique em um estado para ver as cidades'}
         </div>
       )}
       <MapContainer
